@@ -3,7 +3,7 @@ Title: Grabbag of Random Functions
 Version: 0.0.0.900
 Authors@R: 
     person("Melissa", "Palmisciano", , "melissa.palmisciano@gmail.com", role = c("aut", "cre"))
-Description: Random set of functions for the Delta training
+Description: Random set of functions for the Delta training.
 License: Apache License (>= 2)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
@@ -11,3 +11,5 @@ RoxygenNote: 7.3.3
 Suggests: 
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
+Imports: 
+    ggplot2
